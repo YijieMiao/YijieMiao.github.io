@@ -4,7 +4,7 @@ permalink: /profile.html
 ---
 
 ## Welcome to my homepage!
-Updates on my research and expository papers, discussion of open problems, and other maths-related topics. *Last updated on December 18, 2026*
+Updates on my research and expository papers, discussion of open problems, and other maths-related topics. *Last updated on December 24, 2026*
 
 ![](Images/lantingxu.jpg)
 
@@ -83,6 +83,9 @@ As my understanding of the content covered in these three presentations is not c
 [Yijie Miao and Bin Shen. Two Methods of Gradient Estimates for the Lichnerowicz Equation and Their Comparison. Taiwanese J. Math. Advance Publication 1 - 26, 2026.](https://doi.org/10.11650/tjm/260401)
 
 #### Preprints
+[Yijie Miao, Bin Shen, and Hui Zhang. Conformal transformations of closed real analytic Lorentzian manifolds. arXiv:2612.38398](https://arxiv.org/abs/2612.38398)
+
+
 [Yijie Miao and Bin Shen. Sharp Dini estimates for the complex Monge–Ampère equation on compact almost Hermitian manifolds. arXiv:2612.22672.](https://arxiv.org/abs/2612.22672)
 
 [Yijie Miao, Bin Shen, and Yuhan Zhu. Local Hamilton-type gradient estimates for the heat equation on collapsing manifolds via parabolic Moser iteration. arXiv:2612.07238.](https://arxiv.org/abs/2612.07238)
