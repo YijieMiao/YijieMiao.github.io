@@ -4,7 +4,7 @@ permalink: /profile.html
 ---
 
 ## Welcome to my homepage!
-Updates on my research and expository papers, discussion of open problems, and other maths-related topics. *Last updated on December 24, 2026*
+Updates on my research and expository papers, discussion of open problems, and other maths-related topics. *Last updated on December 26, 2026*
 
 ![](Images/lantingxu.jpg)
 
@@ -205,6 +205,10 @@ Notes on campus life and interests beyond mathematics.
 * [Mathematical Humor II](SEU/math-jokes-lsq-647.pdf)
 
 ### Links
+* [MCF-stack](https://aosunmath.github.io/MCF-stack/)：孙奥借助 AI 辅助建设的平均曲率流特殊解资料库，整理自收缩解、平移解、自膨胀解及古老解等例子，附有图示、性质与文献出处，便于按主题查阅。
+* [Tricki](https://www.tricki.org/)：Timothy Gowers 等人发起的数学解题方法库，整理常用证明技巧与思考策略。目前保留为静态资料站，可按问题类型和数学主题浏览。
+* [John Baez’s Stuff](https://math.ucr.edu/home/baez/)：John Baez 的数学物理资料站，汇集科普与研究性文章、课程笔记和讲座，涵盖范畴论、几何、物理及其相互联系。
+* [The Geometry, Analysis, and Topology Stacks Project](https://ricciflow.org/sidechat/)：Bennett Chow 等人参与的几何、分析与拓扑在线讲义项目，可按主题浏览相关定义、定理与证明。根据 Chow 的介绍，经过多轮修订的 [Ricci Flow on Surfaces](https://ricciflow.org/threetheorems/riemannian-geometry/ricci-flow/surfaces/) 已可供学生尝试阅读，后续计划继续逐节改进讲解，下一步是 Hamilton 的三维流形定理。项目仍在持续完善中。
 * [Math Daily](/math-daily/)：我搭建的 arXiv 数学论文阅览室，可按研究兴趣自选数学分类，持续追踪新论文与修订动态，支持历史检索、收藏与已读管理、作者关注及 RSS 订阅，并提供论文动态统计与 AI 使用声明检索。
 * [ICM Conjectures](https://icmconjectures.com/)：由董彬、居浩成和 Gergely Bérczi 发起的开放协作项目, 系统整理历届国际数学家大会（ICM）论文集中提出的重要猜想与开放问题, 并追踪其研究进展、相关文献及当前状态；同时也为数学 AI 的真实推理能力评测提供具有文献依据的基准. [Here](/notes/Geometry_at_the_ICM_Problems.pdf) 是使用 GPT 5.6 Sol 整理出的几何部分，当前收录 278 个问题.
 * [AI Safety For Mathematicians](https://mathforaisafety.org/). A starting point for mathematicians who want to engage with AI safety.
