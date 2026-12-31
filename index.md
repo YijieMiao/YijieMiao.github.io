@@ -205,7 +205,7 @@ Notes on campus life and interests beyond mathematics.
 * [Mathematical Humor II](SEU/math-jokes-lsq-647.pdf)
 
 ### Links
-* **[Koakuma — Every proof, with everything it needs.](https://github.com/YijieMiao/Koakuma)** 我写的 Lean 4 证明分享工具。输入定理名，它会把证明所需的本地源码整理成独立的 Lake 项目，并记录依赖版本，方便读者在原仓库之外重新编译、检验证明。[下载预编译包](https://github.com/YijieMiao/Koakuma/releases/latest)
+* **[Koakuma — Every proof, with everything it needs.](https://github.com/YijieMiao/Koakuma)** 我设计的 Lean 4 证明分享工具。输入定理名，它会把证明所需的本地源码整理成独立的 Lake 项目，并记录依赖版本，方便读者在原仓库之外重新编译、检验证明。[下载预编译包](https://github.com/YijieMiao/Koakuma/releases/latest)
 * [MCF-stack](https://aosunmath.github.io/MCF-stack/)：孙奥借助 AI 辅助建设的平均曲率流特殊解资料库，整理自收缩解、平移解、自膨胀解及古老解等例子，附有图示、性质与文献出处，便于按主题查阅。
 * [Tricki](https://www.tricki.org/)：Timothy Gowers 等人发起的数学解题方法库，整理常用证明技巧与思考策略。目前保留为静态资料站，可按问题类型和数学主题浏览。
 * [John Baez’s Stuff](https://math.ucr.edu/home/baez/)：John Baez 的数学物理资料站，汇集科普与研究性文章、课程笔记和讲座，涵盖范畴论、几何、物理及其相互联系。
